@@ -1,0 +1,9 @@
+LANGUAGES: Uzbek, English
+VIDEO_TYPE: 3D animated short story
+VIDEO_FORMAT: Vertical 9:16
+
+UZBEK STORY:
+Bir kuni kichkina quyon sehrli o‘rmonda adashib qoldi. U qo‘rqdi, ammo yo‘lda yaralangan qushchani ko‘rdi. Quyon unga yordam berdi. Qushcha esa osmonga uchib, quyonga uyiga qaytish yo‘lini ko‘rsatdi. Yaxshilik doimo yaxshilik bilan qaytadi.
+
+ENGLISH STORY:
+One day, a little rabbit got lost in a magical forest. He was scared, but then he saw an injured bird. The rabbit helped the bird. The bird flew into the sky and showed the rabbit the way home. Kindness always comes back.
