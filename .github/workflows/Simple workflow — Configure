@@ -1,0 +1,13 @@
+name: AI STORY WORLD
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 12 * * *"
+
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start automation
+        run: echo "AI STORY WORLD is running!"
